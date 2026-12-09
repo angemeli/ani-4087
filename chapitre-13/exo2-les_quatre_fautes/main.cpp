@@ -61,27 +61,22 @@ int main() {
          symptomes += " PLONGE";
          plonge++;
       }
-
       if (vy > 0) {
          symptomes += " MONTE";
          monte++;
       }
-
       if (h < v) {
          symptomes += " LENT";
          lent++;
       }
-
       if (ly != 0) {
          symptomes += " ROULE";
          roule++;
       }
-
       if (plat <= 0.0001) {
          symptomes += " GARDE";
          garde++;
       }
-      
       if (symptomes.empty()) {
          symptomes = " AUCUNE";
       }
