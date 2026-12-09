@@ -1,0 +1,8 @@
+Mes libellés :
+Avancer par petits sauts : vous choisissez un point au sol et vous y apparaissez d'un coup, sans sensation de glissade. Glisser en continu : vous avancez sans coupure dans la direction du regard, ce qui peut gêner si vous êtes sensible. Tourner par petits bonds : le décor pivote d'un coup par petites étapes plutôt que de tourner sans arrêt. Assombrir les bords en marchant : les contours de l'image s'adoucissent doucement quand vous bougez pour limiter l'inconfort.
+
+Le lecteur :
+[À compléter après avoir fait lire tes libellés à une personne qui n'a jamais mis de casque VR : note honnêtement ce qu'elle a compris, ce qui a été clair ou ambigu pour elle, sans inventer.]
+
+Pourquoi avant :
+Ce menu est placé avant l'entrée dans la salle parce que la gêne liée au mouvement apparaît vite dès qu'on se déplace dans le monde virtuel. Si une personne sensible doit fouiller dans les menus une fois déjà dans la scène et mal à l'aise, elle subit déjà l'inconfort avant même d'avoir trouvé le bon réglage. Proposer un point de départ prudent dès l'entrée permet d'essayer l'application dans de bonnes conditions et d'ajuster ses préférences avant de s'exposer au mouvement.
