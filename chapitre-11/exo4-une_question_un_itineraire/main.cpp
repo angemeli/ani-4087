@@ -8,7 +8,7 @@ bool lireLigne(string& ligne) {
    if (!getline(cin, ligne)) {
       return false;
    }
-   
+
    if (!ligne.empty() && ligne.back() == '\r') {
       ligne.pop_back();
    }
@@ -16,7 +16,8 @@ bool lireLigne(string& ligne) {
    return true;
 }
 
-// Recopie la valeur signe par signe, mais saute un antislash quand le signe suivant est aussi un antislash
+// Recopie la valeur signe par signe,
+// mais saute un antislash quand le signe suivant est aussi un antislash
 string nettoyerValeur(const string& brute) {
    string valeur;
    for (size_t i = 0; i < brute.size(); i++) {
@@ -110,7 +111,7 @@ int main() {
       if (absolu) {
          cout << i << " ABSOLU\n";
          cout << i << " CHARGE " << valeur << "\n";
-      } 
+      }
       
       else {
          // Relative : le dossier du manifeste (jusqu'à son dernier séparateur

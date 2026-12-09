@@ -37,7 +37,7 @@ void ajouterVariables(const string& ligne, vector<string>& variables) {
       while (fin < ligne.size() && estSigneDeNom(ligne[fin])) {
          fin++;
       }
-      
+
       if (fin == p + 3) {
          continue;
       }
@@ -105,8 +105,8 @@ int main() {
    cout << "IGNOREES " << n - entete << "\n";
    if (variables.empty()) {
       cout << "VARIABLE AUCUNE\n";
-   } 
-   
+   }
+
    else {
       for (const string& v : variables) {
          cout << "VARIABLE " << v << "\n";

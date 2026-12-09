@@ -57,9 +57,9 @@ int main() {
 
    for (const string& unite : unites) {
       map<string, string> parent;   // pour chaque nom, le fichier qui l'a fait rencontrer
-      set<string> vus; // noms déjà rencontrés, l'unité comprise
-      queue<string> file; // parcours par niveaux
-      string trouve; // premier en-tête externe rencontré
+      set<string> vus;  // noms déjà rencontrés, l'unité comprise
+      queue<string> file;  // parcours par niveaux
+      string trouve;  // premier en-tête externe rencontré
 
       vus.insert(unite);
       file.push(unite);
@@ -95,8 +95,8 @@ int main() {
 
       if (trouve.empty()) {
          cout << unite << " NON\n";
-      } 
-      
+      }
+
       else {
          // Reconstruction du chemin en remontant de l'en-tête externe jusqu'à l'unité
          string chemin = trouve;
