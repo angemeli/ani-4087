@@ -1,8 +1,8 @@
-Mes libellés :
-Avancer par petits sauts : vous choisissez un point au sol et vous y apparaissez d'un coup, sans sensation de glissade. Glisser en continu : vous avancez sans coupure dans la direction du regard, ce qui peut gêner si vous êtes sensible. Tourner par petits bonds : le décor pivote d'un coup par petites étapes plutôt que de tourner sans arrêt. Assombrir les bords en marchant : les contours de l'image s'adoucissent doucement quand vous bougez pour limiter l'inconfort.
+Le moment d'arrêt :
+L'essai aurait dû être arrêté à t = 150 secondes, dès l'apparition du premier signe observé (le silence de l'utilisateur). En réalité virtuelle, on n'attend jamais qu'une personne demande à arrêter ni qu'un symptôme fort comme la pâleur apparaisse : le premier signe visible marque la limite de confort, et poursuivre jusqu'à 300 secondes a imposé 150 secondes d'exposition de trop.
 
-Le lecteur :
-[À compléter après avoir fait lire tes libellés à une personne qui n'a jamais mis de casque VR : note honnêtement ce qu'elle a compris, ce qui a été clair ou ambigu pour elle, sans inventer.]
+La cause probable :
+À t = 150 secondes, l'utilisateur se trouve dans un segment de vitesse constante (de 110 à 170 secondes), dont le risque est pourtant faible. Le malaise s'est déclenché à cet instant parce que l'inconfort sensoriel s'accumule avec un temps de latence : juste avant, l'utilisateur a subi 15 secondes d'accélération (risque fort, de 60 à 75 secondes) suivies immédiatement de 35 secondes de rotation à la manette (risque très fort, de 75 à 110 secondes), soit 50 secondes consécutives de conflit élevé. Le silence observé à 150 secondes est la conséquence différée de cette surcharge sensorielle passée, et non du mouvement calme en cours.
 
-Pourquoi avant :
-Ce menu est placé avant l'entrée dans la salle parce que la gêne liée au mouvement apparaît vite dès qu'on se déplace dans le monde virtuel. Si une personne sensible doit fouiller dans les menus une fois déjà dans la scène et mal à l'aise, elle subit déjà l'inconfort avant même d'avoir trouvé le bon réglage. Proposer un point de départ prudent dès l'entrée permet d'essayer l'application dans de bonnes conditions et d'ajuster ses préférences avant de s'exposer au mouvement.
+Les trois questions :
+Après l'essai, les trois questions à poser sont : « Est-ce que ça allait ? », « Qu'est-ce qui a gêné ? » et « À quel moment précis cela a-t-il commencé ? ». C'est la troisième question (« À quel moment précis cela a-t-il commencé ? ») qui donne une réponse directement exploitable, car elle permet de relier le début réel du malaise au segment précis de l'application qui l'a provoqué (ici l'enchaînement accélération puis rotation entre 60 et 110 secondes) plutôt que de se limiter à un avis global ou flou.
