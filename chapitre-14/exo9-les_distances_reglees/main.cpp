@@ -67,7 +67,8 @@ int main() {
 
    vector<ConfigAudio> configs(k);
    for (int i = 0; i < k; i++) {
-      cin >> configs[i].modele >> configs[i].minDist >> configs[i].maxDist >> configs[i].rCentesimes;
+      cin >> configs[i].modele >> configs[i].minDist 
+         >> configs[i].maxDist >> configs[i].rCentesimes;
    }
 
    int n;
