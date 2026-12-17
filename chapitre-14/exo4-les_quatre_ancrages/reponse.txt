@@ -1,0 +1,8 @@
+La carte du lieu :
+Pour une carte qu'on consulte de temps en temps, l'ancrage au monde (ou à la main, type tablette) est le plus pertinent : ancrée au monde, la carte reste stable à un endroit précis du lieu et correspond à l'espace réel traversé, ce qui évite d'encombrer le champ visuel en permanence. Si l'on souhaite l'emporter avec soi dans ses déplacements tout en gardant un geste naturel de consultation ponctuelle, l'ancrage à la main est également adapté, à l'inverse d'un ancrage à la tête qui imposerait la carte devant les yeux en continu.
+
+Le corps :
+À l'image 2, la tête tourne d'un quart de tour (hk = 1) mais reste au même endroit (0, 0) : le panneau ancré au corps ne tourne pas avec la tête et reste en (0, -400), ce qui le place hors du champ de vision courant (HORS). C'est exactement ce qu'on veut pour une ceinture d'outils ou un panneau corporel : l'élément suit la position du corps lors des déplacements, mais ne pivote pas avec le regard et ne s'affiche pas quand on lève ou tourne la tête ailleurs, évitant ainsi de polluer la vue en permanence.
+
+La tête :
+Même lorsqu'un panneau ancré à la tête est toujours VU (toujours dans le champ de vision), il reste inconfortable à lire parce qu'il suit chaque mouvement de la tête et fuit dès qu'on essaie de diriger le regard vers lui. De plus, un élément collé au champ de vision occupe l'espace visuel en continu, peut gêner la perception de l'environnement et impose souvent une distance ou un angle peu naturel par rapport à l'effort de convergence oculaire.

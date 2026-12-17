@@ -1,0 +1,8 @@
+Un rayon :
+Entre les positions 3 (-150, 300) et 4 (-100, 300), le modèle à un seul rayon passe brusquement de bloqué (b1 = 1, v1 = 300, c1 = 100) à dégagé (b1 = 0, v1 = 1000, c1 = 1000), créant un saut brutal de 700 millièmes de volume et de 900 millièmes de coupure. C'est faux acoustiquement car le passage devant l'ouverture d'une porte ne provoque pas un commutateur binaire tout-ou-rien : l'onde sonore diffracte et s'ouvre progressivement à mesure que la porte entre dans le champ d'écoute.
+
+La porte ouverte :
+À la position 3 (-150, 300), le rayon direct vers (0, 0) est encore bloqué par le mur gauche (b1 = 1), mais les deux rayons décalés vers (30, 0) et (0, 30) passent par l'ouverture de 80 cm entre x = -40 et x = 40 (b3 = 1). Le module audio n'applique donc pas une occlusion complète : le volume monte à 767 millièmes et la coupure reste à 700 millièmes, traduisant qu'une partie de l'énergie traverse déjà la porte ouverte.
+
+Loin ou caché :
+Un son lointain s'atténue surtout globalement (baisse de niveau) tandis que l'air absorbe progressivement les hautes fréquences, mais un son caché derrière un mur subit une diffraction et une transmission sélective où les basses fréquences contournent et traversent mieux l'obstacle que les aigus. Couper la fréquence du passe-bas (jusqu'à 100 millièmes à un rayon ou 100 millièmes/paliers de 300 millièmes à trois rayons) reproduit cet étouffement des aigus propre aux obstacles, au lieu d'imiter simplement un recul en distance.

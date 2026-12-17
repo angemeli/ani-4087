@@ -1,0 +1,8 @@
+Ce qu'on entend :
+Aux images 4 à 6, alors que le visiteur a cumulé 4000 mm (quatre mètres) d'avancée vers l'avant (-z) avec le décalage de monde, l'auditeur SANS reste accroché près de l'origine de la tête et perçoit la source comme étant toujours à environ 3000 mm au lieu de s'en être approché à 1000 mm (à l'image 4). De plus, le côté perçu s'inverse : à l'image 5, la source est entendue à DROITE au lieu de GAUCHE, et à l'image 6, elle est entendue à GAUCHE au lieu de DROITE.
+
+La correction :
+auditeurX = hx + decX; auditeurZ = hz + decZ;
+
+Pourquoi personne ne le signale :
+L'oubli du décalage ne provoque ni plantage ni message d'erreur car toutes les coordonnées, vecteurs et distances restent parfaitement valides et finis : le moteur audio spatialise simplement le son à partir d'une position d'auditeur incomplète (sans le déplacement au manche), ce qui produit un son cohérent en apparence mais faux dans l'espace.
