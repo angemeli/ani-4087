@@ -1,0 +1,8 @@
+La course :
+À l'instant 0, la personne 1 obtient l'objet parce que son message arrive chez l'hôte à 5 ms, avant celui de la personne 2 qui met 30 ms. C'est donc la latence réseau (et non l'instant d'envoi) qui départage la course.
+
+L'arbitre :
+Sans arbitre central, chacun croirait posséder l'objet dès sa propre saisie et deux personnes pourraient le déplacer simultanément dans des directions opposées (ou le faire disparaître/téléporter), créant un conflit d'état irréconciliable.
+
+L'injustice :
+Quand la personne 1 envoie PRENDRE à 200 ms (arrivée à 205 ms), le message LACHER de la personne 2 (envoyé à 200 ms avec 30 ms de latence) n'arrive chez l'hôte qu'à 230 ms. À 205 ms, la personne 2 est donc encore propriétaire aux yeux de l'hôte, ce qui entraîne le refus de la demande de la personne 1.
