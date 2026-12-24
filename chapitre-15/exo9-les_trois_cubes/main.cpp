@@ -20,20 +20,28 @@ int normaliserQuart(long long k) {
 
 void repereTete(int k, long long& fx, long long& fz, long long& rx, long long& rz) {
    if (k == 0) {
-      fx = 0; fz = -1;
-      rx = 1; rz = 0;
+      fx = 0;
+      fz = -1;
+      rx = 1;
+      rz = 0;
    }
    else if (k == 1) {
-      fx = -1; fz = 0;
-      rx = 0; rz = -1;
+      fx = -1;
+      fz = 0;
+      rx = 0;
+      rz = -1;
    }
    else if (k == 2) {
-      fx = 0; fz = 1;
-      rx = -1; rz = 0;
+      fx = 0;
+      fz = 1;
+      rx = -1;
+      rz = 0;
    }
    else {
-      fx = 1; fz = 0;
-      rx = 0; rz = 1;
+      fx = 1;
+      fz = 0;
+      rx = 0;
+      rz = 1;
    }
 }
 
