@@ -1,0 +1,8 @@
+Avec la borne :
+De 50 à 150 ms, la position avancée suit la vitesse de 1,2 mm/ms jusqu'à 180 mm. À partir de 150 ms (silence de 100 ms, égal à la borne B), la tête s'arrête net à 180 mm et reste figée à cette position jusqu'à 1000 ms, puis disparaît (ABSENT) dès que le silence dépasse D = 1000 ms (à 1100, 1600, 1700 et 2000 ms).
+
+Sans la borne :
+La personne continue de glisser indéfiniment à 1,2 mm/ms (jusqu'à 2400 mm à 2000 ms) sans jamais être retirée. Elle franchit la demi-largeur de la salle (2000 mm) entre 1600 ms (1920 mm, DEDANS) et 1700 ms (2040 mm, DEHORS).
+
+Plausible :
+Un arrêt bref (100 ms) reste plausible pour l'œil car la tête ne se téléporte pas et l'inertie perçue est limitée ; en revanche, un glissement continu finit par casser la cohérence spatiale et traverser les murs. Au-delà du délai D, il faut retirer l'avatar plutôt que le laisser figé éternellement, car sans nouvelle balise rien ne prouve qu'il est encore présent.

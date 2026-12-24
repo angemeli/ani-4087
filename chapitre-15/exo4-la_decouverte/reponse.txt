@@ -1,0 +1,8 @@
+Le silence :
+Sur le réseau, aucun message d'au revoir n'est garanti : un câble débranché, une coupure Wi-Fi ou une fermeture brutale ne préviennent jamais le client. L'âge calculé depuis la dernière balise est donc la seule preuve fiable qu'un hôte est encore actif.
+
+Le délai :
+Après sa dernière balise à 1400 ms, B02 a mis 3100 ms à disparaître (retrait constaté à 4500 ms). C'est plus que T = 3000 ms parce que le retrait n'est déclenché qu'au prochain événement reçu quand l'âge dépasse strictement T : à 4400 ms, son âge valait exactement 3000 ms (non expiré), et il n'y a pas eu d'événement entre 3000 et 4500 ms pour déclencher la purge.
+
+Le diagnostic :
+Je teste d'abord une connexion directe par adresse IP (hors diffusion UDP) pour vérifier si le problème vient du réseau (broadcast bloqué, pare-feu sur le port de balise ou sous-réseaux séparés) avant de suspecter le code d'écoute ou de dédoublonnage.
