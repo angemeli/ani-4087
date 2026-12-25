@@ -45,7 +45,8 @@ void repereTete(int k, long long& fx, long long& fz, long long& rx, long long& r
    }
 }
 
-string trouverOuAttribuerCouleur(long long id, const vector<string>& palette, vector<CouleurIdentifiant>& table) {
+string trouverOuAttribuerCouleur(long long id,
+const vector<string>& palette, vector<CouleurIdentifiant>& table) {
    for (size_t i = 0; i < table.size(); i++) {
       if (table[i].id == id) {
          return table[i].couleur;
